@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://one-priority-f40949bf.zappy5.app/sitemap.xml

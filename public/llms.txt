@@ -1,0 +1,57 @@
+# One-priority — Generative Engine Optimization Map
+
+> A טכנולוגיה ומערכות מידע business.
+
+---
+
+## Pages
+
+### בית
+https://one-priority-f40949bf.zappy5.app
+גלו את חברת יישום פריוריטי בישראל המומחית המספקת פתרונות מתקדמים. צרו קשר עוד היום לייעוץ חינם!
+
+### שירותים
+https://one-priority-f40949bf.zappy5.app/services
+גלו את מגוון שירותי יישום מערכת פריוריטי לעסקים שלנו - ייעוץ, הטמעה, שדרוג ותמיכה מקצועית. צרו קשר היום!
+
+### אודות
+https://one-priority-f40949bf.zappy5.app/about
+הכירו את One-priority - חברת יישום פריוריטי בישראל המובילה עם ניסיון עשיר וצוות מומחים. למדו על הערכים והחזון שלנו.
+
+### צור קשר
+https://one-priority-f40949bf.zappy5.app/contact
+צרו קשר עם חברת יישום פריוריטי בישראל המובילה. קבלו ייעוץ מקצועי והצעת מחיר מותאמת אישית. אנחנו כאן לעזור!
+
+## Legal & Policy
+
+### Privacy Policy
+https://one-priority-f40949bf.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://one-priority-f40949bf.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://one-priority-f40949bf.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About One-priority
+One-priority is a business in the טכנולוגיה ומערכות מידע industry.
+
+## Target Audience
+חברות בינוניות וארגונים גדולים
+
+## Industry
+טכנולוגיה ומערכות מידע
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://one-priority-f40949bf.zappy5.app/sitemap.xml
+- **Robots.txt**: https://one-priority-f40949bf.zappy5.app/robots.txt
